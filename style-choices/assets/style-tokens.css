@@ -1,0 +1,377 @@
+/* style-choices · 21 套皮肤变量
+   用法：<body data-style="cyberpunk">，只覆盖变量，不改布局；C 组（bento / new-chinese）例外。
+   来源：references/A-visual.md、B-layout.md、C-structure.md。
+   标注「推导」的值是原文只给了描述、没给 hex，由锚点色推出；换品牌时优先改这几项。
+   约束：--r 与 --bw 必须被两种以上元素真的用到，否则等于没换风格。 */
+
+[data-style] {
+  --surface: color-mix(in srgb, var(--bg) 94%, var(--ink));
+  --muted: color-mix(in srgb, var(--ink) 58%, var(--bg));
+  --line: color-mix(in srgb, var(--ink) 14%, transparent);
+  --shadow: none;
+}
+
+/* ── A 组：只换视觉，布局固定（11） ───────────────────────────── */
+
+[data-style="cyberpunk"] {
+  --bg: #05060a;
+  --surface: #0b0d16;            /* 推导 */
+  --ink: #eaf6ff;                /* 推导 */
+  --muted: color-mix(in srgb, var(--ink) 55%, var(--bg));
+  --accent: #00e5ff;
+  --accent-2: #ff2d95;
+  --on-accent: #04121a;          /* 推导 */
+  --line: rgba(0, 229, 255, 0.28);
+  --r: 2px;
+  --bw: 1px;
+  --font-d: "Cascadia Mono", Consolas, monospace;
+  --font-b: "Cascadia Mono", Consolas, monospace;
+}
+
+[data-style="hud"] {
+  --bg: #04141a;
+  --surface: #07222b;            /* 推导 */
+  --ink: #d8fff7;                /* 推导 */
+  --muted: rgba(216, 255, 247, 0.62);
+  --accent: #2ee6c8;
+  --on-accent: #04141a;
+  --line: #2ee6c8;
+  --r: 0;
+  --bw: 1px;
+  --font-d: "Cascadia Mono", Consolas, monospace;
+  --font-b: "Cascadia Mono", Consolas, monospace;
+}
+
+[data-style="art-deco"] {
+  --bg: #0e1b2a;
+  --surface: #142434;            /* 推导 */
+  --ink: #f4ecd8;                /* 推导 */
+  --muted: rgba(244, 236, 216, 0.62);
+  --accent: #c9a227;
+  --on-accent: #1a1206;
+  --line: rgba(201, 162, 39, 0.55);
+  --r: 0;
+  --bw: 1px;
+  --font-d: Georgia, "Songti SC", "SimSun", serif;
+  --font-b: Georgia, "Songti SC", "SimSun", serif;
+}
+
+[data-style="aurora"] {
+  --bg: #07080d;
+  --surface: rgba(255, 255, 255, 0.08);
+  --ink: #f3f4ff;                /* 推导 */
+  --muted: rgba(243, 244, 255, 0.65);
+  --accent: #818cf8;
+  --accent-2: #f472b6;
+  --on-accent: #0b0d14;
+  --line: rgba(255, 255, 255, 0.14);
+  --r: 22px;
+  --bw: 0;
+  --font-d: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-b: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  /* 需配 3 层径向光斑 + filter: blur(80-120px) 才成立 */
+}
+
+[data-style="vaporwave"] {
+  --bg: #12081f;                 /* 推导 */
+  --surface: #1d0e30;            /* 推导 */
+  --ink: #ffe9fb;                /* 推导 */
+  --muted: rgba(255, 233, 251, 0.6);
+  --accent: #ff71ce;
+  --accent-2: #b967ff;
+  --on-accent: #2a0a2e;
+  --line: rgba(255, 113, 206, 0.4);
+  --r: 0;
+  --bw: 1px;
+  --font-d: Georgia, "Songti SC", serif;
+  --font-b: -apple-system, "PingFang SC", sans-serif;
+}
+
+[data-style="bauhaus"] {
+  --bg: #ffffff;
+  --surface: #f4f1e8;            /* 推导 */
+  --ink: #111111;
+  --muted: #5c5c5c;              /* 推导 */
+  --accent: #e63329;
+  --accent-2: #1a4fa0;
+  --on-accent: #ffffff;
+  --line: #111111;
+  --r: 0;
+  --bw: 2px;
+  --font-d: "Bahnschrift", "Century Gothic", "PingFang SC", sans-serif;
+  --font-b: "Bahnschrift", "Century Gothic", "PingFang SC", sans-serif;
+  /* 第三个原色：--accent-3: #f4c20d */
+}
+
+[data-style="neo-brutalism"] {
+  --bg: #fffdf5;                 /* 推导 */
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #3d3d3d;              /* 推导 */
+  --accent: #ffde59;             /* 推导 */
+  --on-accent: #000000;
+  --line: #000000;
+  --r: 10px;
+  --bw: 3px;
+  --shadow: 6px 6px 0 #000;
+  --font-d: "Arial Black", Impact, "PingFang SC", sans-serif;
+  --font-b: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+[data-style="pixel"] {
+  --bg: #1a1c2c;
+  --surface: #262a3f;            /* 推导 */
+  --ink: #f4f4f8;                /* 推导 */
+  --muted: #9aa0c0;              /* 推导 */
+  --accent: #ffcd75;             /* 推导 */
+  --on-accent: #1a1c2c;
+  --line: #4a4e69;               /* 推导 */
+  --r: 0;
+  --bw: 4px;
+  --shadow: 4px 4px 0 #000;
+  --font-d: "Cascadia Mono", Consolas, monospace;
+  --font-b: "Cascadia Mono", Consolas, monospace;
+  /* 所有尺寸取 4 的倍数，字号 12/16/20 */
+}
+
+[data-style="y2k"] {
+  --bg: #dfe7ef;                 /* 推导 */
+  --surface: linear-gradient(160deg, #f2f7fb, #c9d6e3 55%, #8ea3b8);
+  --ink: #101820;                /* 推导 */
+  --muted: #465a6b;              /* 推导 */
+  --accent: #00e0ff;
+  --accent-2: #ff4fa3;
+  --on-accent: #06202a;
+  --line: rgba(16, 24, 32, 0.14);
+  --r: 999px;
+  --bw: 1px;
+  --font-d: "Bahnschrift", "Arial Rounded MT Bold", "PingFang SC", sans-serif;
+  --font-b: -apple-system, "PingFang SC", sans-serif;
+}
+
+[data-style="neumorphism"] {
+  --bg: #e0e5ec;
+  --surface: #e0e5ec;
+  --ink: #2c3440;                /* 推导 */
+  --muted: #5b6778;              /* 推导 */
+  --accent: #2f5fd0;             /* 推导 */
+  --on-accent: #ffffff;
+  --line: rgba(163, 177, 198, 0.55);
+  --r: 16px;
+  --bw: 0;
+  --shadow: 8px 8px 16px #a3b1c6, -8px -8px 16px #ffffff;
+  --font-d: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-b: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+[data-style="claymorphism"] {
+  --bg: #ffeef2;                 /* 推导 */
+  --surface: #fff6f8;            /* 推导 */
+  --ink: #3b2430;                /* 推导 */
+  --muted: #7d5f6d;              /* 推导 */
+  --accent: #ff8fab;             /* 推导 */
+  --on-accent: #3b2430;
+  --line: rgba(59, 36, 48, 0.1);
+  --r: 28px;
+  --bw: 0;
+  --shadow: inset 0 -6px 12px rgba(0, 0, 0, 0.18), 0 12px 24px rgba(0, 0, 0, 0.12);
+  --font-d: "Arial Rounded MT Bold", "PingFang SC", sans-serif;
+  --font-b: -apple-system, "PingFang SC", sans-serif;
+}
+
+/* ── B 组：只换视觉，布局为「左名称右价格」（8） ─────────────── */
+
+[data-style="retro-terminal"] {
+  --bg: #050805;
+  --surface: #0a120a;            /* 推导 */
+  --ink: #33ff66;
+  --muted: #1fa347;              /* 推导 */
+  --accent: #33ff66;
+  --on-accent: #050805;
+  --line: #1e6b33;               /* 推导 */
+  --r: 0;
+  --bw: 1px;
+  --shadow: 0 0 8px currentColor;
+  --font-d: "Cascadia Mono", Consolas, monospace;
+  --font-b: "Cascadia Mono", Consolas, monospace;
+}
+
+[data-style="skeuomorphism"] {
+  --bg: #e8dcc8;
+  --surface: #f0e6d4;            /* 推导 */
+  --ink: #3a2f24;                /* 推导 */
+  --muted: #6f5f4c;              /* 推导 */
+  --accent: #8a5a2b;             /* 推导 */
+  --on-accent: #ffffff;
+  --line: #b9a888;               /* 推导 */
+  --r: 8px;
+  --bw: 2px;
+  --shadow: inset 0 1px 0 #fff, inset 0 -1px 0 rgba(0, 0, 0, 0.18), 0 2px 4px rgba(0, 0, 0, 0.12);
+  --font-d: Georgia, "Songti SC", serif;
+  --font-b: "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+[data-style="glassmorphism"] {
+  --bg: #6d5bd0;                 /* 推导：背景必须有色斑 */
+  --surface: rgba(255, 255, 255, 0.12);
+  --ink: #ffffff;
+  --muted: rgba(255, 255, 255, 0.75);
+  --accent: #a78bfa;             /* 推导 */
+  --on-accent: #1a1030;
+  --line: rgba(255, 255, 255, 0.35);
+  --r: 18px;
+  --bw: 1px;
+  --font-d: -apple-system, "PingFang SC", sans-serif;
+  --font-b: -apple-system, "PingFang SC", sans-serif;
+  /* backdrop-filter: blur(16-24px)；正文最容易掉到 4.5:1 以下，必须手校 */
+}
+
+[data-style="brutalism"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #000000;
+  --accent: #000000;
+  --on-accent: #ffffff;
+  --line: #000000;
+  --r: 0;
+  --bw: 3px;
+  --font-d: "Times New Roman", Times, "Songti SC", serif;
+  --font-b: "Times New Roman", Times, "Songti SC", serif;
+}
+
+[data-style="pop-art"] {
+  --bg: #ffe600;
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #333333;
+  --accent: #ff2b2b;
+  --on-accent: #ffffff;
+  --line: #000000;
+  --r: 0;
+  --bw: 3px;
+  --shadow: 6px 6px 0 #000;
+  --font-d: "Arial Black", Impact, "PingFang SC", sans-serif;
+  --font-b: -apple-system, "PingFang SC", sans-serif;
+  /* 网点：radial-gradient(circle, #000 1px, transparent 1px) 0 0/4px 4px */
+}
+
+[data-style="memphis"] {
+  --bg: #fdf6e3;
+  --surface: #ffffff;
+  --ink: #161616;
+  --muted: #5a5a5a;              /* 推导 */
+  --accent: #ff5c8a;
+  --accent-2: #00736b;
+  --accent-3: #ffc93c;
+  --on-accent: #161616;
+  --line: #161616;
+  --r: 4px;
+  --bw: 3px;
+  --shadow: 6px 6px 0 #161616;
+  --font-d: "Arial Black", Impact, "PingFang SC", sans-serif;
+  --font-b: "Segoe UI", "Microsoft YaHei", sans-serif;
+}
+
+[data-style="editorial"] {
+  --bg: #fbf7f0;                 /* 推导 */
+  --surface: #f4ede1;            /* 推导 */
+  --ink: #1d1a16;                /* 推导 */
+  --muted: #6b6156;              /* 推导 */
+  --accent: #8c2f2f;             /* 推导 */
+  --on-accent: #ffffff;
+  --line: rgba(29, 26, 22, 0.16);
+  --r: 0;
+  --bw: 1px;
+  --font-d: Georgia, "Songti SC", "SimSun", serif;
+  --font-b: Georgia, "Songti SC", "SimSun", serif;
+  /* 正文 17-18px / 1.7，栏宽 60-70 字符，column-count: 2 */
+}
+
+[data-style="swiss"] {
+  --bg: #ffffff;
+  --surface: #ffffff;
+  --ink: #000000;
+  --muted: #4a4a4a;              /* 推导 */
+  --accent: #e30613;
+  --on-accent: #ffffff;
+  --line: rgba(0, 0, 0, 0.12);
+  --r: 0;
+  --bw: 0;
+  --font-d: "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+  --font-b: "Helvetica Neue", Arial, "PingFang SC", sans-serif;
+}
+
+/* ── C 组：只有这两个允许改布局（2） ─────────────────────────── */
+
+[data-style="bento"] {
+  --bg: #f2f2f7;                 /* 推导 */
+  --surface: #ffffff;
+  --ink: #111111;
+  --muted: #6b6b70;              /* 推导 */
+  --accent: #0a84ff;             /* 推导 */
+  --on-accent: #ffffff;
+  --line: rgba(0, 0, 0, 0.08);
+  --r: 20px;
+  --bw: 0;
+  --font-d: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --font-b: -apple-system, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --gap-tile: 14px;
+  --pad-tile: 22px;
+}
+
+[data-style="new-chinese"] {
+  --bg: #f4efe6;
+  --surface: #faf6ee;            /* 推导 */
+  --ink: #1f1c18;
+  --muted: #8a8175;
+  --accent: #a8321e;
+  --on-accent: #f4efe6;
+  --line: rgba(31, 28, 24, 0.2);
+  --r: 0;
+  --bw: 1px;
+  --font-d: "Songti SC", "SimSun", "Source Han Serif SC", serif;
+  --font-b: "Songti SC", "SimSun", "Source Han Serif SC", serif;
+  /* 标题 40-64px，letter-spacing: .1em；正文 15-16px，行高 1.9 */
+}
+
+/* ── C 组布局（只在这两个 data-style 下生效） ─────────────────── */
+
+[data-style="bento"] .bento {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-auto-rows: minmax(160px, auto);
+  grid-auto-flow: dense;
+  gap: var(--gap-tile);
+}
+
+[data-style="bento"] .bento > .tile {
+  border-radius: var(--r);
+  padding: var(--pad-tile);
+  background: var(--surface);
+}
+
+[data-style="bento"] .tile-hero { grid-column: span 2; grid-row: span 2; }
+[data-style="bento"] .tile-wide { grid-column: span 2; }
+[data-style="bento"] .tile-tall { grid-row: span 2; }
+
+@media (max-width: 760px) {
+  [data-style="bento"] .bento {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  [data-style="bento"] .tile-tall { grid-row: auto; }
+}
+
+[data-style="new-chinese"] .v-title {
+  writing-mode: vertical-rl;
+  letter-spacing: 0.1em;
+}
+
+[data-style="new-chinese"] .seal {
+  display: inline-block;
+  padding: 6px 8px;
+  background: var(--accent);
+  color: var(--on-accent);
+  font-family: var(--font-d);
+  line-height: 1.1;
+}
