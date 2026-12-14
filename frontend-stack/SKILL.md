@@ -71,7 +71,7 @@ phase starts, not all up front. Skip a phase that the task does not need.
 |---|---|---|---|
 | Diagnose | the job is *change* | `impeccable:impeccable` (`critique`) | `impeccable:impeccable` (`audit`) for a11y/perf debt |
 | Direction | new work, or any complaint about looks | identity flow below when the product has no brand or its identity is being replaced; otherwise product: `frontend-design:frontend-design`, marketing: `taste:design-taste-frontend` | reference research before directions; `ui-ux-pro-max:ui-ux-pro-max` lookup only after the concept |
-| Build | always | the project's component library (its docs, components, tokens, MCP server if any) | new marketing pages: `impeccable:impeccable` via `reference/new-work.md`; `ui-ux-pro-max:ui-styling` when shadcn/Tailwind |
+| Build | always | the project's component library (its docs, components, tokens, MCP server if any) | new marketing pages: `impeccable:impeccable` via `impeccable/reference/new-work.md`; `ui-ux-pro-max:ui-styling` when shadcn/Tailwind |
 | Motion | the change moves, a named effect is requested, or a state change needs feedback | `motion-vocabulary` (classification, quota, selection, surface admission, spec card) | `emil-design-eng` (whether to animate, feel, implementation) |
 | Review | anything user-facing | see step 8 | - |
 
@@ -293,9 +293,9 @@ For anything user-facing, end with a review pass before calling it done:
    chosen concept devices. Without tooling, report the missing visual evidence;
    do not claim the screenshot gate passed.
 2. `impeccable:impeccable` `audit` (or delegate to the `ui-reviewer` agent).
-   For new marketing pages, Build follows Impeccable's `reference/new-work.md`
+   For new marketing pages, Build follows Impeccable's `impeccable/reference/new-work.md`
    and hands captures + direction contract to `impeccable-finish-reviewer`
-   (`plugins/impeccable/agents/impeccable-finish-reviewer.md` in this repo).
+   (`plugins/impeccable/agents/impeccable-finish-reviewer.md`；本机未随包，按 `local-install.md` §6 在会话内执行).
    Follow its `recapture` / `rebuild` / `fix` / `ship` disposition; use its
    documented fallback only when agents are unavailable.
 3. If the change has motion, run `motion-vocabulary`'s eight checks: properties,
