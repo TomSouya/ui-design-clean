@@ -92,7 +92,7 @@ the user asked for. Research references before proposing directions (see
 [identity-flow.md, step 2](references/identity-flow.md#2-research-before-directions));
 `reference-gallery.md` is not shipped with this install; seed the board from
 `ui-from-10web/references/10-sites.md` and
-`UI-upper/references/routing-matrix.md`, grouped by the problem each one solves.
+`ui-upper/references/routing-matrix.md`, grouped by the problem each one solves.
 UI UX Pro Max supplies UX and stack rules; category styles and presets are
 finishing material after the concept, never its source. When the project has a
 design system, use UI UX Pro Max for UX and stack rules only, not to replace
@@ -115,7 +115,7 @@ distance ranking; a low distance does not override a structural mismatch.
 
 ### Installed leads on this machine
 
-`style-choices`, `ui-from-10web` and `UI-upper` are first-class leads here, not
+`style-choices`, `ui-from-10web` and `ui-upper` are first-class leads here, not
 skills outside the table. Only one of them leads a given task:
 
 - **Direction** → `style-choices` when the request has no style keywords, or when
@@ -123,7 +123,7 @@ skills outside the table. Only one of them leads a given task:
   variables, never information architecture.
 - **Build** → `ui-from-10web` when every decision must trace to a source and land
   as a spec card, and the deliverable is runnable code.
-- **Brief and interaction** → `UI-upper` when the input is one sentence, or when
+- **Brief and interaction** → `ui-upper` when the input is one sentence, or when
   the work needs interaction and micro-motion recipes.
 
 Loading all three produces three competing token sets. Pick one lead, at most one
@@ -154,8 +154,8 @@ fixed visual choices. Presets finish a direction; they never generate it.
 | Landing page for a developer tool / API / AI product | `taste:design-taste-frontend`, or the identity flow first when there is no brand | `ui-from-10web` (first-screen order + spec cards); `impeccable:impeccable` new-work in Build |
 | New landing page, portfolio, marketing site with a brand | `taste:design-taste-frontend` | `frontend-design:frontend-design` for direction; `ui-from-10web` for section order and spec cards; `impeccable:impeccable` new-work in Build |
 | No style keywords, or the user wants comparable directions | `style-choices` | `taste:design-taste-frontend` anti-template checks; its `references/A-visual.md`, `B-layout.md`, `C-structure.md` for tokens |
-| Every decision must cite a source and land as a spec card | `ui-from-10web` | `UI-upper` for dimension lookup; `impeccable:impeccable` (`polish`) at the end |
-| One-line brief, needs decomposition plus interaction recipes | `UI-upper` | `emil-design-eng:animate` for feel; `style-choices` for the skin |
+| Every decision must cite a source and land as a spec card | `ui-from-10web` | `ui-upper` for dimension lookup; `impeccable:impeccable` (`polish`) at the end |
+| One-line brief, needs decomposition plus interaction recipes | `ui-upper` | `emil-design-eng:animate` for feel; `style-choices` for the skin |
 | New product UI: dashboard, settings, tables, multi-step flows | `frontend-design:frontend-design` | `ui-ux-pro-max:ui-ux-pro-max` (stack + UX guidelines), `impeccable:impeccable` for `harden` at the end |
 | Redesign or restyle an existing product app | phases: Diagnose → Direction (`frontend-design:frontend-design`) → Build → Review | `ui-ux-pro-max:ui-styling` in Build when shadcn/Tailwind |
 | Redesign an existing marketing site | `taste:redesign-existing-projects` | `impeccable:impeccable` (`critique`) first |

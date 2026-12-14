@@ -14,7 +14,7 @@
 | `ui-ux-pro-max` | UI/UX 规则书：风格、配色、字体、UX 规范、图表 | 选风格 / 配色 / 字体 / UX 审查 |
 | `impeccable` | 设计命令集：shape/critique/audit/polish/harden 等 | 审查、打磨、收尾 |
 | `ui-from-10web` | 每个决策可溯源到 10 个灵感站点，产出规格卡 + 可运行代码 | 需要「来源可查」的建站 |
-| `UI-upper` | 维度路由器：一句需求 → 6 行 brief → 按维度取规格 → 代码 | 只有一句话的建站请求 |
+| `ui-upper` | 维度路由器：一句需求 → 6 行 brief → 按维度取规格 → 代码 | 只有一句话的建站请求 |
 | `style-choices` | 一句风格词换视觉方向，21 套风格打分 | 没有风格关键词 / 要多方向比较 |
 | `motion-vocabulary` | 动效词表：分类、配额、选型、规格卡 | 需要「加点高级动画」时 |
 
@@ -28,7 +28,7 @@
    |---|---|---|
    | Diagnose（改造） | `impeccable`（critique） | `impeccable`（audit） |
    | Direction | 无品牌走 identity flow；产品用 `frontend-design`；营销用 `design-taste-frontend`；无风格词用 `style-choices` | `ui-ux-pro-max`（概念之后） |
-   | Build | 项目组件库；营销新页可走 `ui-from-10web` 或 `UI-upper` | `ui-ux-pro-max`（shadcn/Tailwind） |
+   | Build | 项目组件库；营销新页可走 `ui-from-10web` 或 `ui-upper` | `ui-ux-pro-max`（shadcn/Tailwind） |
    | Motion | `motion-vocabulary` | `emil-design-eng` |
    | Review | 见 SKILL.md 第 8 节 | — |
 
