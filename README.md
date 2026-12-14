@@ -12,7 +12,7 @@
 | `design-taste-frontend` | 落地页 / 作品集 / 改版的「反 AI 味」设计与预检 | 营销页、作品集 |
 | `emil-design-eng` | Emil Kowalski 的 UI 打磨：组件、动画决策、手感 | 动效手感、交互细节 |
 | `ui-ux-pro-max` | UI/UX 规则书：风格、配色、字体、UX 规范、图表 | 选风格 / 配色 / 字体 / UX 审查 |
-| `impeccable` | 设计命令集：shape/critique/audit/polish/harden 等 | 审查、打磨、收尾 |
+| `impeccable` | 设计命令集：shape/critique/audit/polish/harden 等（v4.5.0 完整版：scripts + 32 reference） | 审查、打磨、收尾 |
 | `ui-from-10web` | 每个决策可溯源到 10 个灵感站点，产出规格卡 + 可运行代码 | 需要「来源可查」的建站 |
 | `ui-upper` | 维度路由器：一句需求 → 6 行 brief → 按维度取规格 → 代码 | 只有一句话的建站请求 |
 | `style-choices` | 一句风格词换视觉方向，21 套风格打分 | 没有风格关键词 / 要多方向比较 |
@@ -35,6 +35,12 @@
 4. 收尾统一：桌面 + 移动截图 → `impeccable audit` → 有动效跑 motion 八项 → 修完重拍。
 
 冲突裁决见 `frontend-stack/references/conflicts.md`；本机映射与降级见 `frontend-stack/references/local-install.md`。
+
+## 来源与版本
+
+- `impeccable`：同步自上游 `pbakaus/impeccable` 的 `skill-v4.5.0`，含 `SKILL.md` + `scripts/impeccable(.cmd)` + 32 个 `reference/*.md`。
+- 其余技能：源自本机 `C:\Users\张梓材\.trae-cn\skills`。
+- 命名：统一为小写 `ui-upper`（原 `UI-upper`）。
 
 ## 安装
 

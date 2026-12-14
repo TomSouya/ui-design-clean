@@ -65,7 +65,6 @@ SKILL.md 是按上游「插件命名空间」写的（`taste:`、`impeccable:`�
 | `references/reference-gallery.md` | 没有现成参考板 | 用 `identity-flow.md` 第 2 步自建；来源取 `ui-from-10web` 的 10 站与 `ui-upper` 的 7 站 |
 | `references/devtool-landing.md` | 开发者工具落地页的专属规格缺失 | 用 `ui-from-10web` 的「首屏结构」维度 + `ui-upper` 的 6 行规格表 |
 | `references/landing-anatomy.md` | 落地页解剖缺失 | 用 `ui-from-10web` 的区块顺序（主张 → 证据 → CTA）+ `ui-upper` 的「唯一主行动」约束 |
-| `impeccable/reference/new-work.md` | 新页面的构建细则缺失 | 按 `identity-flow.md` 第 7 节 + `ui-from-10web` 第 4 步执行 |
 | `plugins/impeccable/agents/impeccable-finish-reviewer.md` | 收尾审查 agent 未安装 | 直接在会话内跑：截图对比 → 对比度/键盘/溢出检查 → 修复后重拍 |
 
 ## 7. 迁移核对补充
