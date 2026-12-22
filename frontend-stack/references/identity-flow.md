@@ -22,7 +22,7 @@
 先有参考板，再有方向。参考板不是收藏夹，是**按它解决的问题分组**的证据。
 
 - 取 3–5 个来源，不要 10 个。每个来源只回答一类问题：首屏怎么说服人、模块怎么排、字体怎么配、状态怎么反馈。
-- 本机的取料点：`ui-from-10web/references/10-sites.md`（10 站，每站一个问题）+ `ui-upper/references/routing-matrix.md`（7 站，按维度分）。
+- 取料点：`references/reference-gallery.md`（上游精选参考板）+ `ui-from-10web/references/10-sites.md`（10 站，每站一个问题）+ `ui-upper/references/routing-matrix.md`（7 站，按维度分）。
 - 每个来源落成一句话参数，例如「主张 ≤ 18 字；主 CTA 在首屏内；社会证明紧贴首屏下方」。**不许写「参考某站的风格」**。
 - 来源不可访问时按已知范式实现，并注明「未取到当期案例」，不许编案例名或网址。
 

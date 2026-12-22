@@ -11,8 +11,8 @@ phase of the work, so the agent loads one lead and at most two supporting
 skills at a time instead of five competing rulebooks.
 
 Names below use upstream plugin namespaces (`taste:`, `impeccable:`,
-`ui-ux-pro-max:`…). This machine installs skills flat, and some packages ship
-without their scripts and references. The mapping, the degraded modes and the
+`ui-ux-pro-max:`…). This install puts skills flat, side by side; the agents ship as playbooks under
+`agents/`. The mapping, the degraded modes and the
 three locally installed leads are in
 [local-install.md](references/local-install.md). Read it before the first load.
 
@@ -90,8 +90,8 @@ For any other complaint about looks, Diagnose and Direction run together: load
 no stack or style. A critique alone is a list of problems, not the new direction
 the user asked for. Research references before proposing directions (see
 [identity-flow.md, step 2](references/identity-flow.md#2-research-before-directions));
-`reference-gallery.md` is not shipped with this install; seed the board from
-`ui-from-10web/references/10-sites.md` and
+seed the board from [reference-gallery.md](references/reference-gallery.md),
+plus `ui-from-10web/references/10-sites.md` and
 `ui-upper/references/routing-matrix.md`, grouped by the problem each one solves.
 UI UX Pro Max supplies UX and stack rules; category styles and presets are
 finishing material after the concept, never its source. When the project has a
@@ -167,8 +167,8 @@ fixed visual choices. Presets finish a direction; they never generate it.
 | Empty, error, loading states, edge cases | `impeccable:impeccable` (`harden`) | - |
 | Only critique or audit, no rebuild asked | `impeccable:impeccable` (`critique` then `audit`) | none: the user asked for a report, not a new direction |
 | "Plan it before coding", discovery, UX flow | `impeccable:impeccable` (`shape`) | - |
-| Vague brief, no direction yet | `frontend-stack:design-director` agent, then route its result here | - |
-| Review a page, component or PR diff | `frontend-stack:ui-reviewer` agent | - |
+| Vague brief, no direction yet | `frontend-stack:design-director` agent (playbook: `agents/design-director.md`), then route its result here | - |
+| Review a page, component or PR diff | `frontend-stack:ui-reviewer` agent (playbook: `agents/ui-reviewer.md`) | - |
 | Set up design context for a repo | `impeccable:impeccable` (`init`, then `document`) | - |
 | Polish before shipping | `impeccable:impeccable` (`polish`) | `emil-design-eng:review-animations` for interaction details |
 | Accessibility, performance, responsive checks | `impeccable:impeccable` (`audit`, `optimize`, `adapt`) | - |
@@ -292,10 +292,10 @@ For anything user-facing, end with a review pass before calling it done:
    browser/screenshot tool. Compare the render with the reference board and
    chosen concept devices. Without tooling, report the missing visual evidence;
    do not claim the screenshot gate passed.
-2. `impeccable:impeccable` `audit` (or delegate to the `ui-reviewer` agent).
+2. `impeccable:impeccable` `audit` (or run the `agents/ui-reviewer.md` playbook).
    For new marketing pages, Build follows Impeccable's `impeccable/reference/new-work.md`
    and hands captures + direction contract to `impeccable-finish-reviewer`
-   (`plugins/impeccable/agents/impeccable-finish-reviewer.md`；本机未随包，按 `local-install.md` §6 在会话内执行).
+   (no separate agent in this install: run `impeccable/reference/degraded/finish-reviewer.md` in-session).
    Follow its `recapture` / `rebuild` / `fix` / `ship` disposition; use its
    documented fallback only when agents are unavailable.
 3. If the change has motion, run `motion-vocabulary`'s eight checks: properties,

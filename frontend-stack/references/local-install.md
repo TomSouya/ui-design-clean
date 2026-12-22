@@ -1,21 +1,21 @@
-# 本机安装映射与降级
+# 安装映射与降级
 
 SKILL.md 是按上游「插件命名空间」写的（`taste:`、`impeccable:`、`ui-ux-pro-max:`…）。
-本机是平级技能目录安装，且部分包只带了 SKILL.md，没带脚本与 reference。
+本安装把技能平级放在同一个技能目录下（上游 agents 以 playbook 形式放在 `frontend-stack/agents/`）。
 **凡本文与 SKILL.md 的表格冲突，以本文为准。**
 
 ## 1. 名称映射
 
-| SKILL.md 里的写法 | 本机实际 | 依赖状态 | 怎么调用 |
+| SKILL.md 里的写法 | 本安装实际 | 依赖状态 | 怎么调用 |
 |---|---|---|---|
 | `taste:design-taste-frontend`<br>`taste:redesign-existing-projects`<br>`taste:minimalist-ui`<br>`taste:industrial-brutalist-ui`<br>`taste:high-end-visual-design`<br>`taste:stitch-design-taste`<br>`taste:full-output-enforcement` | `design-taste-frontend` | 单文件，可用 | 全部作为同一个技能载入；表里说的「预设 / 模式」按它的章节找，不要当成独立技能名 |
-| `impeccable:impeccable`（critique / audit / polish / harden / shape / onboard / clarify / adapt / optimize / distill / typeset / colorize / layout / bolder / quieter / delight / init / document / extract） | `impeccable` | 完整（已从上游 skill-v4.5.0 同步 scripts 与 reference） | Windows 使用 `scripts/impeccable.cmd`（其余平台 `scripts/impeccable`）；调用失败时退回直接读 `PRODUCT.md` / `DESIGN.md` 并按 Modes / Commands 执行；模式名作为参数传入，不要当技能名 |
-| `ui-ux-pro-max:ui-styling`<br>`ui-ux-pro-max:design-system`<br>`ui-ux-pro-max:brand`<br>`ui-ux-pro-max:design`<br>`ui-ux-pro-max:banner-design`<br>`ui-ux-pro-max:slides` | `ui-ux-pro-max` | 缺 `scripts/search.py` | 只当**规则书**用（Rule Categories、Query Contract、Before Delivering App UI），不当检索库；风格 / 配色 / 字体数据改用 `style-choices/references/*` 与 `ui-upper/references/style-presets.md` |
+| `impeccable:impeccable`（critique / audit / polish / harden / shape / onboard / clarify / adapt / optimize / distill / typeset / colorize / layout / bolder / quieter / delight / init / document / extract） | `impeccable` | 完整（上游 skill-v4.5.0 的 `.claude/skills/impeccable` 全量：SKILL.md + scripts + reference）；引擎二进制不随包，首次运行 `scripts/impeccable` 时自动下载 | 运行 `<impeccable 技能目录>/scripts/impeccable <verb>`（Windows 无 `sh` 时用 `scripts/impeccable.cmd`）；调用失败时退回直接读 `PRODUCT.md` / `DESIGN.md` 并按 Modes / Commands 执行；模式名作为参数传入，不要当技能名 |
+| `ui-ux-pro-max:ui-styling`<br>`ui-ux-pro-max:design-system`<br>`ui-ux-pro-max:brand`<br>`ui-ux-pro-max:design`<br>`ui-ux-pro-max:banner-design`<br>`ui-ux-pro-max:slides` | `ui-ux-pro-max` | 完整（`scripts/search.py` + `data/` + `references/`，同步自 JaimeJunr/claude-code-frontend-skills 镜像） | 用 `python3 <ui-ux-pro-max 技能目录>/scripts/search.py` 检索；子技能 ui-styling / design-system / brand / design / banner-design / slides 未安装，相关请求只用主技能的检索与规则 |
 | `emil-design-eng:animate`<br>`emil-design-eng:review-animations`<br>`emil-design-eng:find-animation-opportunities`<br>`emil-design-eng:apple-design`<br>`emil-design-eng:mobile-native`<br>`emil-design-eng:prototype`<br>`emil-design-eng:pick-ui-library`<br>`emil-design-eng:ask-sonner` | `emil-design-eng` | 单文件，可用 | 按它的章节执行（动画决策框架、缓动、弹簧、组件原则），不要按子技能名去找 |
-| `emil-design-eng:animation-vocabulary` | `motion-vocabulary`（本机新增） | 完整 | 动效选型、surface 准入、规格卡与审查；手感与实现仍由 `emil-design-eng` 负责 |
+| `emil-design-eng:animation-vocabulary` | `motion-vocabulary`（本仓库新增） | 完整 | 动效选型、surface 准入、规格卡与审查；手感与实现仍由 `emil-design-eng` 负责 |
 | `ux-research:ux-copy`<br>`ux-research:user-research`<br>`ux-research:research-synthesis` | 未安装 | — | 跳过。文案用 `impeccable` 的 clarify 段 + 项目自有文案；研究类需求如实说明未安装 |
 | `taste-imagegen:*`<br>`emil-native:*`<br>`indie-dev-stack:indie-dev-stack` | 未安装 | — | 跳过。非 UI 请求直接做能做的那部分，并说明一次 |
-| （上游没有）`style-choices` / `ui-from-10web` / `ui-upper` | 已安装，完整 | 有 references / assets | 见第 2 节；它们是本机的正式 lead，不是「表外技能」 |
+| （上游没有）`style-choices` / `ui-from-10web` / `ui-upper` | 已安装，完整 | 有 references / assets | 见第 2 节；它们是本安装的正式 lead，不是「表外技能」 |
 
 ## 2. 三套本地路由的分工
 
@@ -58,16 +58,19 @@ SKILL.md 是按上游「插件命名空间」写的（`taste:`、`impeccable:`�
 2. 可用静态检查替代一部分：横向溢出（`scrollWidth > clientWidth`）、文字断行、对比度、焦点可见性。
 3. 静态检查不能替代视觉证据；交付里分开写「已检查」与「未验证」。
 
-## 6. 上游未随安装提供的文件
+## 6. 已从上游补齐的文件
 
-| 缺失文件 | 影响 | 替代 |
-|---|---|---|
-| `references/reference-gallery.md` | 没有现成参考板 | 用 `identity-flow.md` 第 2 步自建；来源取 `ui-from-10web` 的 10 站与 `ui-upper` 的 7 站 |
-| `references/devtool-landing.md` | 开发者工具落地页的专属规格缺失 | 用 `ui-from-10web` 的「首屏结构」维度 + `ui-upper` 的 6 行规格表 |
-| `references/landing-anatomy.md` | 落地页解剖缺失 | 用 `ui-from-10web` 的区块顺序（主张 → 证据 → CTA）+ `ui-upper` 的「唯一主行动」约束 |
-| `plugins/impeccable/agents/impeccable-finish-reviewer.md` | 收尾审查 agent 未安装 | 直接在会话内跑：截图对比 → 对比度/键盘/溢出检查 → 修复后重拍 |
+| 文件 | 用途 |
+|---|---|
+| `references/reference-gallery.md` | 现成参考板；identity flow 第 2 步优先从这里取，再补 `ui-from-10web` 的 10 站与 `ui-upper` 的 7 站 |
+| `references/devtool-landing.md` | 开发者工具 / API / AI 产品落地页专属规格 |
+| `references/landing-anatomy.md` | 落地页解剖与首屏检查（ui-reviewer 第 4 步引用） |
+| `references/settings-pages.md` | 设置页验收清单（ui-reviewer 第 5 步引用） |
+| `agents/design-director.md`、`agents/ui-reviewer.md` | 上游子 agent 定义；不能派生子 agent 时，在会话内按其步骤执行 |
+| `impeccable/reference/degraded/finish-reviewer.md` | 收尾审查（替代未安装的 `impeccable-finish-reviewer` agent），在会话内执行 |
 
-## 7. 迁移核对补充
+## 7. 仍未安装的部分
 
-- `frontend-stack:design-director`、`frontend-stack:ui-reviewer` 两个子 agent 未随包提供：SKILL.md 第 4 节中凡把 lead 指到这两个 agent 的行，改为在会话内直接按该行语义执行（等价动作），不要声称已调用 agent。
-- `impeccable` 已补齐：`SKILL.md` + `scripts/impeccable(.cmd)` + 32 个 `reference/*.md`（上游 skill-v4.5.0）。
+- `taste` 的 `references/tells.md`：`design-taste-frontend` 是单文件，tell 检查改用其 anti-slop 与 pre-flight 章节。
+- `ux-research`、`taste-imagegen`、`emil-native`、`indie-dev-stack`：见第 1 节，跳过并如实说明。
+- 调用子 agent 时不要声称已调用；没有子 agent 能力就按 `agents/*.md` 的步骤在会话内执行。
