@@ -47,14 +47,17 @@
 
 ## 许可
 
+根目录 `LICENSE`（MIT）覆盖本仓库新增内容；下列第三方目录保留各自许可，冲突时以各自的许可文件为准。
+
 | 目录 | 许可 | 随附文件 |
 |---|---|---|
+| 仓库根（新增内容） | MIT | `LICENSE` |
 | `frontend-stack` | MIT（JaimeJunr/claude-code-frontend-skills） | `frontend-stack/LICENSE` |
 | `impeccable` | Apache License 2.0 | `impeccable/LICENSE`、`impeccable/NOTICE.md` |
 | `ui-ux-pro-max` | MIT | `ui-ux-pro-max/LICENSE` |
 | `frontend-design` | Apache License 2.0（Anthropic 官方技能） | `frontend-design/LICENSE.txt` |
 | `design-taste-frontend`、`emil-design-eng` | 上游单文件技能，未随仓库附带许可文件 | — |
-| `style-choices`、`ui-from-10web`、`ui-upper`、`motion-vocabulary` | 本仓库新增，尚未单独声明许可（默认保留所有权利） | — |
+| `style-choices`、`ui-from-10web`、`ui-upper`、`motion-vocabulary` | MIT（按根 `LICENSE`） | — |
 
 再分发时保留上表文件；Apache 2.0 的 `NOTICE.md` 不得删除或改写署名段。
 
