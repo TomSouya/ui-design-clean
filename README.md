@@ -52,7 +52,7 @@
 | `frontend-stack` | MIT（JaimeJunr/claude-code-frontend-skills） | `frontend-stack/LICENSE` |
 | `impeccable` | Apache License 2.0 | `impeccable/LICENSE`、`impeccable/NOTICE.md` |
 | `ui-ux-pro-max` | MIT | `ui-ux-pro-max/LICENSE` |
-| `frontend-design` | Anthropic 官方技能条款 | `frontend-design/LICENSE.txt` |
+| `frontend-design` | Apache License 2.0（Anthropic 官方技能） | `frontend-design/LICENSE.txt` |
 | `design-taste-frontend`、`emil-design-eng` | 上游单文件技能，未随仓库附带许可文件 | — |
 | `style-choices`、`ui-from-10web`、`ui-upper`、`motion-vocabulary` | 本仓库新增，尚未单独声明许可（默认保留所有权利） | — |
 
