@@ -11,7 +11,7 @@
 | `design-taste-frontend` | 落地页 / 作品集 / 改版的「反 AI 味」设计与预检 | 营销页、作品集 |
 | `emil-design-eng` | Emil Kowalski 的 UI 打磨：组件、动画决策、手感 | 动效手感、交互细节 |
 | `ui-ux-pro-max` | UI/UX 规则书：风格、配色、字体、UX 规范、图表 | 选风格 / 配色 / 字体 / UX 审查 |
-| `impeccable` | 设计命令集：shape/critique/audit/polish/harden 等（v4.5.0 完整版：scripts + reference） | 审查、打磨、收尾 |
+| `impeccable` | 设计命令集：shape/critique/audit/polish/harden 等（v4.5.0：scripts + reference + LICENSE/NOTICE；引擎二进制首次运行时下载） | 审查、打磨、收尾 |
 | `ui-from-10web` | 每个决策可溯源到 10 个灵感站点，产出规格卡 + 可运行代码 | 需要「来源可查」的建站 |
 | `ui-upper` | 维度路由器：一句需求 → 6 行 brief → 按维度取规格 → 代码 | 只有一句话的建站请求 |
 | `style-choices` | 一句风格词换视觉方向，21 套风格打分 | 没有风格关键词 / 要多方向比较 |
@@ -38,12 +38,25 @@
 
 ## 来源与版本
 
-- `frontend-stack`：基于 [JaimeJunr/claude-code-frontend-skills](https://github.com/JaimeJunr/claude-code-frontend-skills)（MIT）的 `frontend-stack` 插件；已补齐上游 `reference-gallery.md`、`devtool-landing.md`、`landing-anatomy.md`、`settings-pages.md` 与 `agents/`，本地新增 `local-install.md`。
-- `impeccable`：上游 [pbakaus/impeccable](https://github.com/pbakaus/impeccable) `skill-v4.5.0` 的 `.claude/skills/impeccable` 全量（Apache 2.0）。引擎二进制不随仓库，首次运行 `scripts/impeccable` 时自动下载。
+- `frontend-stack`：基于 [JaimeJunr/claude-code-frontend-skills](https://github.com/JaimeJunr/claude-code-frontend-skills)（MIT，随附 `LICENSE`）的 `frontend-stack` 插件；已补齐上游 `reference-gallery.md`、`devtool-landing.md`、`landing-anatomy.md`、`settings-pages.md` 与 `agents/`，本地新增 `local-install.md`、`chain.md`。
+- `impeccable`：上游 [pbakaus/impeccable](https://github.com/pbakaus/impeccable) `skill-v4.5.0` 的 `.claude/skills/impeccable` 全量（Apache 2.0，随附 `LICENSE` 与 `NOTICE.md`，后者含 ehmo/platform-design-skills 的 MIT 署名；该文件里的 `skill/reference/` 对应本仓库的 `impeccable/reference/`）。引擎二进制不随仓库，首次运行 `scripts/impeccable` 时自动下载；下载失败时按 `local-install.md` 的兜底直接读 `PRODUCT.md` / `DESIGN.md`。
 - `ui-ux-pro-max`：同步自 JaimeJunr/claude-code-frontend-skills 中的 [nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill) 镜像，含 `scripts/`、`data/`、`references/`（MIT）；未带上游 `scripts/tests/`。
 - `frontend-design`：Anthropic 官方技能，附 `LICENSE.txt`。
 - `style-choices`、`ui-from-10web`、`ui-upper`、`motion-vocabulary`：本仓库新增并随仓库维护；各自的「上游与边界」写在对应 `SKILL.md` 里，统一由 `frontend-stack` 路由。
 - 命名：统一为小写 `ui-upper`（原 `UI-upper`）。
+
+## 许可
+
+| 目录 | 许可 | 随附文件 |
+|---|---|---|
+| `frontend-stack` | MIT（JaimeJunr/claude-code-frontend-skills） | `frontend-stack/LICENSE` |
+| `impeccable` | Apache License 2.0 | `impeccable/LICENSE`、`impeccable/NOTICE.md` |
+| `ui-ux-pro-max` | MIT | `ui-ux-pro-max/LICENSE` |
+| `frontend-design` | Anthropic 官方技能条款 | `frontend-design/LICENSE.txt` |
+| `design-taste-frontend`、`emil-design-eng` | 上游单文件技能，未随仓库附带许可文件 | — |
+| `style-choices`、`ui-from-10web`、`ui-upper`、`motion-vocabulary` | 本仓库新增，尚未单独声明许可（默认保留所有权利） | — |
+
+再分发时保留上表文件；Apache 2.0 的 `NOTICE.md` 不得删除或改写署名段。
 
 ## 安装
 
@@ -53,6 +66,6 @@
 
 ## 隐私与可移植性
 
-- 仓库只含技能文本与公开数据，不含本机绝对路径、个人账号、私有服务地址或任何凭据。
+- 仓库只含技能文本与公开数据，不含本地绝对路径、个人账号、私有服务地址或任何凭据。
 - 示例配图使用公开占位服务（如 `picsum.photos`）或项目内 SVG；私有素材由使用者自备，不入库。
 - 新增文件不要写入个人目录、内部接口地址、机器名；提交前用 `git diff --check` 与全文检索自查一遍。
