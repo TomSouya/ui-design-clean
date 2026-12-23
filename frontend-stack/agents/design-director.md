@@ -21,7 +21,9 @@ You turn a brief into a design direction. You do not implement it.
    `WebFetch` for 4-6 same-category products and 2 outside the category. Follow
    identity-flow's research step; seed it from
    `references/reference-gallery.md` and re-inspect
-   the entries you use. Inspect user-supplied screenshots or ask the
+   the entries you use, adding `ui-from-10web/references/10-sites.md` and
+   `ui-upper/references/routing-matrix.md` as secondary boards. Inspect
+   user-supplied screenshots or ask the
    caller to capture references with its available browser tools when needed.
    Return the reference board: source, category relation, signature element,
    one quoted voice line, hero device, ownability and gaps. Save it in the plan
@@ -61,6 +63,8 @@ Reference board: <table or saved note path; inspected count and missing sources>
 - Navigation and key flows: ...
 - Components / library: ...
 - Motion: where it animates, durations, easing, reduced-motion behavior
+  (names, quota and timing from `motion-vocabulary`; feel and implementation
+  from `emil-design-eng`)
 - Copy tone: ...
 - Avoid: 3-5 specific things this page must not do
 

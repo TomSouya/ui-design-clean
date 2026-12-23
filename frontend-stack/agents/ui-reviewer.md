@@ -38,7 +38,12 @@ then run the passes that apply:
    `audit` command. Contrast, focus, keyboard, semantics, responsive behavior,
    theming, performance anti-patterns.
 3. **Motion** (only if the diff touches transitions, animations, springs,
-   gestures or animation libraries): `emil-design-eng:review-animations`.
+   gestures or animation libraries): `emil-design-eng:review-animations`
+   for feel and implementation, then `motion-vocabulary`'s eight checks
+   (properties, timing, reduced-motion static equivalent, no scroll
+   hijacking, data honesty, touch/keyboard parity, spec-card completeness,
+   quota). Where they disagree, `motion-vocabulary` sets the quota and the
+   timing red line; report only the winning advice.
 4. **Generic-looking output** (new pages, visible redesigns or identity
    reviews): judge the captures against the reference board, concept devices
    and anti-template list in `frontend-design:frontend-design`; on marketing
@@ -57,6 +62,12 @@ then run the passes that apply:
    `references/settings-pages.md` against the
    inventory in the plan or `DESIGN.md`. A setting unreachable by search or
    a destructive action without confirmation is "Must fix".
+
+6. **Source-traced build acceptance** (only when the page was built with
+   `ui-from-10web`): run its 验收清单 and confirm every shipped section still
+   matches its spec card (source, layout device, type scale, motion spec).
+   A spec card that no longer matches the code is "Should fix"; a missing
+   spec card for a section is "Must fix" in this pass.
 
 Skip a pass whose plugin is not installed and say so in the report.
 For new marketing pages, the caller also runs Impeccable new-work's

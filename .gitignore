@@ -10,3 +10,7 @@ node_modules/
 *.log
 *.tmp
 teardown-out/
+
+# Python 运行时缓存
+__pycache__/
+*.py[cod]

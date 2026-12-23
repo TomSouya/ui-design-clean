@@ -22,7 +22,8 @@ description: Route each design decision, including layout, typography, color, co
 | 情况 | 做法 |
 | --- | --- |
 | 需要整套前端栈选型、组件库、技术决策 | 交给 `frontend-stack` |
-| 需要更细的动效手感、组件打磨 | 交给 `impeccable` 或 `design-taste-frontend`（存在才调用） |
+| 需要动效选型、配额与规格卡 | 交给 `motion-vocabulary`；手感、缓动与实现细节交给 `emil-design-eng` |
+| 需要审查、打磨、收尾 | 交给 `impeccable`（critique / audit / polish），不要在 Build 阶段顺手改方向 |
 | 需要把方案交给外部 Agent 或设计师 | 本技能出规格卡 + `assets/prompt-template.md` |
 | 默认路径 | 本技能自己取规格、自己写代码 |
 

@@ -22,6 +22,9 @@ SKILL.md 是按上游「插件命名空间」写的（`taste:`、`impeccable:`�
 三者都能独自跑完全流程，**所以同一任务只让其中一个 lead**，另两个只能当 support。
 三个同时 lead 会出现三套 token 互相覆盖，这正是「平均化」的来源。
 
+四套本地技能（本节三个 + `motion-vocabulary`）在九技能链路中的阶段顺序、
+交接物与通过条件见 [chain.md](chain.md)。
+
 | Lead | 什么时候 | 产出 | 不要用来 |
 |---|---|---|---|
 | `style-choices` | 没有风格关键词；要在多个视觉方向之间横向比较；给已有页面换气质 | 3 个候选 + 距离分 + 每个的风险；落地为 10 个 CSS 变量 + 风格动效候选（配额与选型见 motion-vocabulary） | 信息架构、业务流程、多步交互 |
@@ -68,6 +71,7 @@ SKILL.md 是按上游「插件命名空间」写的（`taste:`、`impeccable:`�
 | `references/settings-pages.md` | 设置页验收清单（ui-reviewer 第 5 步引用） |
 | `agents/design-director.md`、`agents/ui-reviewer.md` | 上游子 agent 定义；不能派生子 agent 时，在会话内按其步骤执行 |
 | `impeccable/reference/degraded/finish-reviewer.md` | 收尾审查（替代未安装的 `impeccable-finish-reviewer` agent），在会话内执行 |
+| `references/chain.md` | 九技能完整链路：每阶段 lead / support、交接物、通过条件与断点降级 |
 
 ## 7. 仍未安装的部分
 

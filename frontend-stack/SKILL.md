@@ -13,7 +13,8 @@ skills at a time instead of five competing rulebooks.
 Names below use upstream plugin namespaces (`taste:`, `impeccable:`,
 `ui-ux-pro-max:`…). This install puts skills flat, side by side; the agents ship as playbooks under
 `agents/`. The mapping, the degraded modes and the
-three locally installed leads are in
+four locally installed skills (`style-choices`, `ui-from-10web`, `ui-upper`,
+`motion-vocabulary`) are in
 [local-install.md](references/local-install.md). Read it before the first load.
 
 ## 1. Read the project first
@@ -71,12 +72,15 @@ phase starts, not all up front. Skip a phase that the task does not need.
 |---|---|---|---|
 | Diagnose | the job is *change* | `impeccable:impeccable` (`critique`) | `impeccable:impeccable` (`audit`) for a11y/perf debt |
 | Direction | new work, or any complaint about looks | identity flow below when the product has no brand or its identity is being replaced; otherwise product: `frontend-design:frontend-design`, marketing: `taste:design-taste-frontend` | reference research before directions; `ui-ux-pro-max:ui-ux-pro-max` lookup only after the concept |
-| Build | always | the project's component library (its docs, components, tokens, MCP server if any) | new marketing pages: `impeccable:impeccable` via `impeccable/reference/new-work.md`; `ui-ux-pro-max:ui-styling` when shadcn/Tailwind |
+| Build | always | the project's component library (its docs, components, tokens, MCP server if any); with no library and no style keywords, `ui-from-10web` or `ui-upper` (one of them, never both) | new marketing pages: `impeccable:impeccable` via `impeccable/reference/new-work.md`; `ui-ux-pro-max:ui-styling` when shadcn/Tailwind; `style-choices` CSS variables as the skin only |
 | Motion | the change moves, a named effect is requested, or a state change needs feedback | `motion-vocabulary` (classification, quota, selection, surface admission, spec card) | `emil-design-eng` (whether to animate, feel, implementation) |
 | Review | anything user-facing | see step 8 | - |
 
 At the start, tell the user the phase plan with the skills of each phase, so
-they see the whole route even though only the first phase is loaded. On Chinese
+they see the whole route even though only the first phase is loaded. The nine
+companion skills (every installed skill except this router), their artifacts,
+handoff records and exit gates are in
+[chain.md](references/chain.md); read it once before a multi-phase task. On Chinese
 pages, add the three checks that break silently: orphan characters from line
 breaking, horizontal overflow, anchor offsets under a sticky header
 (`ui-from-10web/references/typography-cn.md`).
@@ -113,7 +117,7 @@ disqualification reason next to the rejected candidate instead of hiding it.
 `style-choices` applies this as a structure filter (A/B/C groups) before its
 distance ranking; a low distance does not override a structural mismatch.
 
-### Installed leads on this machine
+### Installed leads in this repo
 
 `style-choices`, `ui-from-10web` and `ui-upper` are first-class leads here, not
 skills outside the table. Only one of them leads a given task:
@@ -304,3 +308,7 @@ For anything user-facing, end with a review pass before calling it done:
 4. Fix the findings and recapture affected views. For personality/identity/
    AI-look requests, a missing signature or a render interchangeable with a
    named competitor can block completion. Report evidence, verdict and gaps.
+5. For marketing work, also run `design-taste-frontend`'s pre-flight checklist
+   and `ui-from-10web`'s acceptance list; both are text-only and need no extra
+   tooling. Record which of the nine skills led each phase in the handoff record
+   (`chain.md` §3) so the route stays auditable.
